@@ -19,9 +19,10 @@ function ContactForm(){
   const hamdaleSubmit = (e) =>{
     e.preventDefault();
     console.log('Form Data Submitted:', fromData);
+
   };
   return(
-    <form onSubmit={hamdaleSubmit}>
+      <form onSubmit={hamdaleSubmit} style={{maxWidth:"400px", margin:"0 auto"}}>
       <div>
         <label htmlFor="name">Name:</label>
         <input 

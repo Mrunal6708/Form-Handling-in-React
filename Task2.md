@@ -1,0 +1,3 @@
+- Controlled components are ideal when you need validation, conditional rendering, or synchronization with other UI elements.
+- Uncontrolled components are simpler and can be more performant for basic inputs, but they sacrifice React’s declarative control.
+- A hybrid approach is sometimes used: uncontrolled inputs for performance, but controlled logic for validation.
